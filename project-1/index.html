@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Improving price transparency in quick commerce | Harikrishna P J</title>
+<meta name="description" content="Zepto vs Blinkit: would showing unit prices make grocery comparison easier? Research, solution and experiment plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Shared styling lives in ../project.css -->
+<link rel="stylesheet" href="../project.css">
+</head>
+<body style="--c:#2457ff">
+<header class="top"><div class="wrap"><a class="logo" href="../index.html">Harikrishna P J</a><a class="back" href="../index.html#case-studies">← All case studies</a></div></header>
+<main class="wrap">
+<!-- PROJECT TITLE: edit heading and summary -->
+<div class="hd"><span class="n">CASE STUDY 1</span><h1>Improving price transparency in quick commerce</h1><p>Zepto vs Blinkit: would showing unit prices make grocery comparison easier? Research, solution and experiment plan.</p></div>
+<!-- PROJECT CONTENT: everything below is editable -->
+<div class="cs">
+<div class="meta2"><span class="tag">Self-initiated case study</span><span class="tag">Product research</span><span class="tag">Dec 2026</span></div>
+<h4 class="k">01 · Overview</h4>
+<p>How do price-conscious customers compare grocery products across quick-commerce apps? Comparing Zepto and Blinkit, I noticed Blinkit showed per-unit pricing on some products, while I couldn't find the same on Zepto's listing page. I wanted to know whether unit prices would make grocery shopping easier and more transparent.</p>
+<h4 class="k">02 · Problem discovery</h4>
+<ul><li>Zepto's free-delivery threshold was about ₹199 in my test. Blinkit's was about ₹149.</li><li>A ₹107 soap showed a ₹7 difference in overall charges between the two apps.</li><li>Both showed handling and late-night fees.</li></ul>
+<p>This made me look at how customers judge product prices, not just the final checkout amount.</p>
+<h4 class="k">03 · My own experience</h4>
+<p>I compare egg prices across local shops and quick-commerce apps. On Zepto I ended up calculating the price per egg by hand. On Blinkit, per-piece prices were shown for 6, 12 and 30 eggs. Zepto's interface felt cleaner, but Blinkit's unit price made comparing easier.</p>
+<div class="shots"><figure><img src="images/blinkit.webp" alt="Blinkit egg search results showing price per piece" loading="lazy"><figcaption><b>Blinkit</b>Price per piece shown above each price (e.g. ₹9.33/pc).</figcaption></figure><figure><img src="images/zepto.webp" alt="Zepto egg search results without price per piece" loading="lazy"><figcaption><b>Zepto</b>Pack size and total price only. No per-piece price.</figcaption></figure></div>
+<div class="tw"><table><tr><th>App</th><th>Listing</th><th>Pack</th><th>Price</th><th>Per piece</th><th>Shown on app?</th></tr>
+<tr><td>Zepto</td><td>Fresh White Eggs</td><td>6 pcs</td><td>₹55</td><td>≈ ₹9.17</td><td>No (my calculation)</td></tr>
+<tr><td>Zepto</td><td>Vijay White Eggs</td><td>30 pcs</td><td>₹266</td><td>≈ ₹8.87</td><td>No (my calculation)</td></tr>
+<tr><td>Blinkit</td><td>Nutri Hatch Farm Fresh White Eggs</td><td>6 pcs</td><td>₹56</td><td>₹9.33</td><td>Yes</td></tr>
+<tr><td>Blinkit</td><td>Nutri Hatch White Eggs</td><td>12 pcs</td><td>₹108</td><td>₹9</td><td>Yes</td></tr></table></div>
+<p style="margin-top:12px"><b>Question:</b> could Zepto make price comparison easier without losing its clean shopping experience?</p>
+<h4 class="k">04 · Customer research</h4>
+<p>Three exploratory interviews on quick-commerce buying behaviour.</p>
+<div class="three"><div class="sec"><h4>Customer 1</h4><ul><li>Uses only Blinkit, rarely for groceries</li><li>Checks quantity and total price</li><li>Doesn't compare with Zepto</li></ul></div><div class="sec"><h4>Customer 2</h4><ul><li>Uses only Blinkit, rarely orders</li><li>Mainly buys flowers</li><li>Doesn't compare across apps</li></ul></div><div class="sec"><h4>Customer 3</h4><ul><li>Uses Zepto most often</li><li>Compares apps with Buyhatke</li><li>Likes Zepto's offers and discounts, such as egg promotions</li><li>Doesn't check unit prices</li></ul></div></div>
+<div class="callout"><b>Key finding:</b> none of the three said they check unit prices before buying. That challenged my starting assumption. These interviews were exploratory, only three people, and not representative of all quick-commerce customers.</div>
+<h4 class="k">05 · Hypothesis and proposed solution</h4>
+<p>Customers comparing pack sizes of the same product may have to work out the unit price by hand, which makes comparing harder. This needs validation with customers who regularly compare pack sizes.</p>
+<p><b>Proposal:</b> show unit prices selectively on Zepto's listing page: eggs (₹ per egg), milk (₹ per litre), rice (₹ per kg), cooking oil (₹ per litre).</p>
+<ul><li>Keep the total price prominent and the unit price secondary</li><li>Only where comparing by quantity makes sense</li><li>Keep Zepto's clean interface</li><li>Use consistent measurement units</li></ul>
+<h4 class="k">06 · Experiment design</h4>
+<p><b>A/B test.</b> Group A sees total price and quantity. Group B also sees the unit price. Both get comparable products and pricing.</p>
+<div class="tags chips"><span class="tag">Primary: product selection time</span><span class="tag">Secondary: add-to-cart rate</span><span class="tag">Outcome: purchase conversion</span><span class="tag">Guardrail: customer feedback</span></div>
+<p style="margin-top:12px">Add-to-cart rate = users adding to cart ÷ users viewing products × 100. Purchase conversion = customers completing purchase ÷ customers viewing products × 100.</p>
+<h4 class="k">07 · Hypothetical experiment result</h4>
+<p><span class="tag grow">Illustrative figures. Not real Zepto data.</span></p>
+<div class="chart"><div class="cm"><h5>Add-to-cart rate</h5><div class="br"><span>A</span><div class="tr"><div class="bar" style="--w:67%"></div></div><span>20%</span></div><div class="br"><span>B</span><div class="tr"><div class="bar b" style="--w:80%"></div></div><span>24%</span></div><div class="delta">+4 pts<small>+20% relative</small></div></div><div class="cm"><h5>Purchase conversion</h5><div class="br"><span>A</span><div class="tr"><div class="bar" style="--w:40%"></div></div><span>12%</span></div><div class="br"><span>B</span><div class="tr"><div class="bar b" style="--w:40%"></div></div><span>12%</span></div><div class="delta">0<small>no change</small></div></div><div class="cm"><h5>Avg. selection time</h5><div class="br"><span>A</span><div class="tr"><div class="bar" style="--w:80%"></div></div><span>40 s</span></div><div class="br"><span>B</span><div class="tr"><div class="bar b" style="--w:60%"></div></div><span>30 s</span></div><div class="delta">−10 s<small>−25% relative</small></div></div></div>
+<div class="callout"><b>My interpretation:</b> B looks promising on add-to-cart rate and selection time, but purchase conversion didn't move. I wouldn't roll it out on this alone. I'd check statistical significance, customer feedback, experiment duration and consistency across product categories.</div>
+<h4 class="k">08 · Expected impact (not measured)</h4>
+<ul><li>Less effort comparing pack sizes</li><li>Better price transparency and confidence in pricing</li><li>Informed choices for price-conscious customers</li><li>Clean look kept through selective use</li></ul>
+<h4 class="k">09 · What I learned</h4>
+<p>Product work starts with observing customer behaviour, not proposing features. I assumed customers needed unit prices, but the interviews showed people rely on total price, discounts and convenience. I learned to separate personal observations from validated customer problems, and to define measurable outcomes before proposing a change.</p>
+<h4 class="k">10 · Limitations and next steps</h4>
+<ul><li>Interview more frequent grocery shoppers</li><li>Find out how customers compare pack sizes</li><li>Check whether manual unit-price calculation is a recurring problem</li><li>Test whether customers notice and understand unit prices</li><li>Run a controlled experiment</li></ul>
+<div class="callout"><b>Final thought:</b> a good product experience isn't about showing more information. It's about showing customers what they need, when they need it, without making the experience more complicated.</div>
+</div>
+<nav class="nav2" aria-label="Case studies"><span></span><a href="../project-2/index.html">Product analytics case study →</a></nav>
+<section class="end"><h2>Let's talk.</h2><div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+<a class="btn pri" href="https://www.linkedin.com/in/harikrishna-p-j/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+<a class="btn" href="https://wa.me/918590406969" target="_blank" rel="noopener">Chat on WhatsApp</a>
+<a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=harikrishna0562@gmail.com" target="_blank" rel="noopener">Send an email</a></div></section>
+</main>
+<script>/* animate chart bars when they scroll into view */
+document.querySelectorAll(".chart").forEach(c=>new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){c.classList.add("in");o.disconnect()}},{threshold:.4}).observe(c));</script>
+</body></html>
